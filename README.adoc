@@ -30,3 +30,6 @@ nix profile install github:p2poolv2/p2pool-anywhere#bitcoind-testnet5
 == References
 
 * https://docs.p2poolv2.org/nix/[P2Poolv2 Docs - Nix Section]
+
+== License
+Licensed under either MIT or Apache 2.0 at your option
