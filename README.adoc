@@ -33,3 +33,6 @@ Documentation for this project is a work-in-progress. Initial efforts will focus
 
 * xref:doc/rpi5-install.adoc[Libre Board / Raspberry Pi CM5 Installation]
 * https://docs.p2poolv2.org/nix/[P2Poolv2 Docs - Nix Section]
+
+== License
+Licensed under either MIT or Apache 2.0 at your option
